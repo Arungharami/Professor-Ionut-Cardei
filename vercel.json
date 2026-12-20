@@ -1,0 +1,12 @@
+{
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "headers": [{
+    "source": "/(.*)",
+    "headers": [
+      {"key":"X-Content-Type-Options","value":"nosniff"},
+      {"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},
+      {"key":"Content-Security-Policy","value":"default-src 'self'; img-src 'self' https://www.fau.edu; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"}
+    ]
+  }]
+}
