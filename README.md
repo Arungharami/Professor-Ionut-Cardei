@@ -6,7 +6,6 @@ An independent, student-created profile of Florida Atlantic University professor
 
 - [FAU faculty directory and portrait](https://www.fau.edu/engineering/about/directory/cardei-i/)
 - [Faculty biography](https://www.cse.fau.edu/~icardei/index.html) and [academic CV](https://www.cse.fau.edu/~icardei/CV-IonutCardei.pdf)
-- [FAU faculty CV collection, p. 37](https://www.fau.edu/uupc/documents/materials/2025/november-3-2025/bs-ai-with-biology-faculty.pdf#page=37)
 - Publication links lead to paper records. Please consult FAU and Canvas for current course information.
 
 ## Site
